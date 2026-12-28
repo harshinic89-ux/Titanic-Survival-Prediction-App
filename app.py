@@ -1,4 +1,3 @@
-```python
 import streamlit as st
 import pandas as pd
 import joblib
@@ -86,4 +85,3 @@ st.caption(
     "trained on the Titanic passenger training dataset."
 )
 st.caption("Predictions are estimates, not guarantees.")
-```
